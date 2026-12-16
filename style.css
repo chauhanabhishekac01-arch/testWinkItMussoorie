@@ -106,8 +106,28 @@ header { width: 100%; height: 3.5rem; border-bottom: 1px solid #ccc; display: fl
 #nextBtn{display: none;}
 
 
-#product-slider { position: fixed; top: 3.5rem; padding-bottom: 10rem; left: 0; width: 100%; height: calc(100svh - 4rem); background-color: rgb(252, 241, 252); z-index: 1000; transform: translateX(-100%); transition: 0.4s ease-in-out; box-shadow: 5px 0 25px rgba(0,0,0,0.2); overflow-y: auto; border: 2px solid black;}
-#product-slider.active { transform: translateX(0); height: 100svh;}
+#product-slider {
+  position: fixed;
+  top: 3.5rem;
+  padding-bottom: calc(10rem + env(safe-area-inset-bottom, 0px));
+  left: 0;
+  width: 100%;
+  height: calc(100svh - 4rem);
+  background-color: rgb(252, 241, 252);
+  z-index: 1000;
+  transform: translateX(-100%);
+  transition: 0.4s ease-in-out;
+  box-shadow: 5px 0 25px rgba(0, 0, 0, 0.2);
+  overflow-y: auto;
+  border: 2px solid black;
+  box-sizing: border-box;
+}
+
+#product-slider.active {
+  transform: translateX(0);
+  height: 100svh;
+  padding-bottom: calc(10rem + env(safe-area-inset-bottom, 0px));
+}
 .slider-header { position: sticky; top: 0; background: rgb(197, 94, 197); padding: 15px 5%; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #ddd; z-index: 10; }
 #slider-title{margin: 0; color: white;}
 .back-btn { border: 1px solid white; background: none; color: white; padding: 8px 15px; border-radius: 5px; cursor: pointer; }
@@ -251,7 +271,6 @@ header { width: 100%; height: 3.5rem; border-bottom: 1px solid #ccc; display: fl
 .side-qty-btn { background: #ffeb3b; border: 1px solid #333; border-radius: 4px; padding: 2px 8px; cursor: pointer; font-weight: bold; }
 
 .address-section { margin-top: 15px; background: #f4f4f4; padding: 12px; border-radius: 8px; }
-/* Apply full width and padding ONLY to text inputs, search inputs, etc., but NOT checkboxes */
 .address-section input:not([type="checkbox"]) {
     width: 100%;
     margin-top: 8px;
@@ -981,8 +1000,15 @@ body.dark-mode .stat-group:nth-child(2) {
     opacity: 0.7;
 }
 
-
-
+.woodstock-checkbox {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Keeps everything to the left */
+    gap: 0px;                   /* Space between text and box */
+    cursor: pointer;             /* Makes the whole label clickable */
+    font-family: sans-serif;      
+    margin: 10px 0px;         /* Adds space below the label */
+}
 
 .theme-popup.show {
     opacity: 1;
@@ -1033,6 +1059,8 @@ body.dark-mode .stat-group:nth-child(2) {
     background-color: #219150;
 }
 .slider-container { display: flex; align-items: center; justify-content: space-between; }
+
+/* Selects the 2nd, 3rd, and 4th child of the collection grid */
 
 
 body.dark-mode .slider-container { background-color: white; }
