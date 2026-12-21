@@ -112,7 +112,7 @@ header { width: 100%; height: 3.5rem; border-bottom: 1px solid #ccc; display: fl
   padding-bottom: calc(10rem + env(safe-area-inset-bottom, 0px));
   left: 0;
   width: 100%;
-  height: calc(100svh - 4rem);
+  height: calc(100dvh - 4rem);
   background-color: rgb(252, 241, 252);
   z-index: 1000;
   transform: translateX(-100%);
@@ -125,7 +125,7 @@ header { width: 100%; height: 3.5rem; border-bottom: 1px solid #ccc; display: fl
 
 #product-slider.active {
   transform: translateX(0);
-  height: 100svh;
+  height: 100dvh;
   padding-bottom: calc(10rem + env(safe-area-inset-bottom, 0px));
 }
 .slider-header { position: sticky; top: 0; background: rgb(197, 94, 197); padding: 15px 5%; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #ddd; z-index: 10; }
@@ -262,7 +262,7 @@ header { width: 100%; height: 3.5rem; border-bottom: 1px solid #ccc; display: fl
 .qty-btn { color:black; background: #ffeb3b !important; border: none !important; }
 .qty-controls span { margin: 0 8px; font-weight: bold; }
 
-#orderSidebar { position: fixed; bottom: 0rem; right: 0; width: 400px; max-width: 100%; height: 100svh; background: white; box-shadow: -5px 0 25px rgba(0,0,0,0.15); transition: 0.4s ease-in-out; transform: translateX(100%); z-index: 1000; padding: 20px; padding-top: 4rem; overflow-y: auto; font-size: 1.2rem;}
+#orderSidebar { position: fixed; bottom: 0rem; right: 0; width: 400px; max-width: 100%; height: 100dvh; background: white; box-shadow: -5px 0 25px rgba(0,0,0,0.15); transition: 0.4s ease-in-out; transform: translateX(100%); z-index: 1000; padding: 20px; padding-top: 4rem; overflow-y: auto; font-size: 1.2rem;}
 #orderSidebar.active { transform: translateX(0); }
 .order-item-detail { display: flex; align-items: center; gap: 15px; border-bottom: 1px solid #eee; padding: 12px 0;}
 .order-item-detail img { width: 45px; height: 45px; object-fit: cover; border-radius: 4px; }
@@ -382,7 +382,7 @@ h6 { font-size: 1.3rem; margin: 0px; padding: 0px; text-align: center;}
     top: 0;
     left: 0;
     width: 100%;
-    height: 100svh;
+    height: 100dvh;
     background: #000;
     z-index: 9999;
     display: flex;
