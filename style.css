@@ -282,7 +282,9 @@ header { width: 100%; height: 3.5rem; border-bottom: 1px solid #ccc; display: fl
 
 /* Style your checkbox labels to stay clean and aligned */
 .woodstock-checkbox,
-.itm-checkbox {
+.itm-checkbox,
+.sr-checkbox,
+.lt-checkbox {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -297,7 +299,9 @@ header { width: 100%; height: 3.5rem; border-bottom: 1px solid #ccc; display: fl
 
 /* Force the checkbox itself to stay normal-sized and push to the far right */
 .woodstock-checkbox input[type="checkbox"],
-.itm-checkbox input[type="checkbox"] {
+.itm-checkbox input,
+.sr-checkbox input,
+.lt-checkbox input[type="checkbox"] {
     width: auto !important;
     margin: 0 !important;
     margin-left: auto !important;
