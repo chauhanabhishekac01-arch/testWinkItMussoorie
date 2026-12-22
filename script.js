@@ -389,6 +389,26 @@ function saveCartToMemory() {
     }));
 }
 
+function clearCart() {
+    products.forEach(p => {
+        if (!p.variants) return;
+        Object.keys(p.variants).forEach(vName => {
+            p.variants[vName].count = 0;
+        });
+    });
+
+    recentAdditions = [];
+    localStorage.removeItem(CART_STORAGE_KEY);
+
+    updateSidebar();
+    if (activeCategory) {
+        renderProducts(activeCategory);
+    }
+    if (orderSidebar) {
+        orderSidebar.classList.remove('active');
+    }
+}
+  
 function loadCartFromMemory() {
     const raw = localStorage.getItem(CART_STORAGE_KEY);
     if (!raw) return;
@@ -1581,6 +1601,7 @@ Object.keys(groupedItems).forEach(cat => {
     });
     
     const encodedMsg = encodeURIComponent(msg);
+    clearCart();
     window.location.href = `https://api.whatsapp.com/send?phone=917983427187&text=${encodedMsg}`;
 });    /** * Infinite Review Slider Module
  */
