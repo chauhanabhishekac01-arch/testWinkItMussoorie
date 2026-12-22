@@ -1154,7 +1154,7 @@ productGrid.addEventListener('click', (e) => {
     // --- VIBRATION ADDITION ---
     // Triggers a short 50ms vibration for haptic feedback
     if (navigator.vibrate) {
-        navigator.vibrate(30);
+        navigator.vibrate(60);
     }
     // --------------------------
 
